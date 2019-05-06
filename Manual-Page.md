@@ -1,4 +1,4 @@
-# SHDB Manual
+# SHDB
 
 db [ add | del | rep | get ] [ parameters... ]
 
